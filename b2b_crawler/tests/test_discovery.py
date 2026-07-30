@@ -31,6 +31,16 @@ def _fake_response(status_code=200, content=b"", text=""):
     return resp
 
 
+class IsDocumentationHostTests(unittest.TestCase):
+    def test_flags_docs_and_developer_subdomains(self):
+        self.assertTrue(discovery.is_documentation_host("https://docs.pingidentity.com/pingone/x.html"))
+        self.assertTrue(discovery.is_documentation_host("https://developer.pingidentity.com/api/x"))
+
+    def test_does_not_flag_marketing_site(self):
+        self.assertFalse(discovery.is_documentation_host("https://www.paloaltonetworks.com/cortex/buyers-toolkit"))
+        self.assertFalse(discovery.is_documentation_host("https://example.com/resources/report"))
+
+
 class FindSitemapUrlsTests(unittest.TestCase):
     @patch("b2b_crawler.discovery.fetch")
     def test_resolves_relative_sitemap_directive(self, mock_fetch):

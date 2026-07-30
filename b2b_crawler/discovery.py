@@ -24,6 +24,32 @@ USER_AGENT = "DemandViewContentCrawler/1.0 (+https://demandview.ai)"
 REQUEST_TIMEOUT = 15
 SITEMAP_NS = {"sm": "http://www.sitemaps.org/schemas/sitemap/0.9"}
 
+# Subdomains that host product/API documentation or support content, not
+# marketing collateral. A page titled "Consent Solution Guide" or path
+# "mfa-reports/..." on one of these is a technical doc, never a
+# syndication-worthy white paper/ebook/report - keyword classification
+# alone can't tell the two apart, so we exclude the host outright.
+NON_CONTENT_SUBDOMAINS = {
+    "docs",
+    "developer",
+    "developers",
+    "dev",
+    "api",
+    "support",
+    "help",
+    "status",
+    "portal",
+    "community",
+    "kb",
+    "wiki",
+}
+
+
+def is_documentation_host(url):
+    host = urlparse(url).netloc.lower()
+    subdomain = host.split(".")[0]
+    return subdomain in NON_CONTENT_SUBDOMAINS
+
 _session = requests.Session()
 _session.headers.update({"User-Agent": USER_AGENT})
 

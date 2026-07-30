@@ -39,6 +39,8 @@ def crawl_target(target, hours=24, now=None):
                 continue
             if not discovery.can_fetch(robots_parser, loc):
                 continue
+            if discovery.is_documentation_host(loc):
+                continue
             asset_type = classify_asset(loc)
             if asset_type is None:
                 continue
@@ -60,6 +62,8 @@ def crawl_target(target, hours=24, now=None):
     # or doesn't cover the resource section.
     for href, text in discovery.discover_resource_links(base_url, resource_paths):
         if href in seen_urls:
+            continue
+        if discovery.is_documentation_host(href):
             continue
         asset_type = classify_asset(text) or classify_asset(href)
         if asset_type is None:

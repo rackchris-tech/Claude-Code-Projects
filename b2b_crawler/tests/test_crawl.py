@@ -60,6 +60,20 @@ class CrawlTargetTests(unittest.TestCase):
     @patch("b2b_crawler.crawl.discovery.discover_resource_links", return_value=[])
     @patch("b2b_crawler.crawl.discovery.find_sitemap_urls", return_value=["https://acme.example.com/sitemap.xml"])
     @patch("b2b_crawler.crawl.discovery.fetch_sitemap_entries")
+    def test_excludes_documentation_subdomain(self, mock_entries, mock_find, mock_links):
+        recent = self.now - timedelta(hours=1)
+        mock_entries.return_value = [
+            # Would otherwise match "guide" and "report", but these are
+            # product docs, not marketing collateral.
+            ("https://docs.acme.example.com/api/consent-solution-guide.html", recent),
+            ("https://developer.acme.example.com/api/audit-report.html", recent),
+        ]
+        assets = crawl_target(self.target, hours=24, now=self.now)
+        self.assertEqual(assets, [])
+
+    @patch("b2b_crawler.crawl.discovery.discover_resource_links", return_value=[])
+    @patch("b2b_crawler.crawl.discovery.find_sitemap_urls", return_value=["https://acme.example.com/sitemap.xml"])
+    @patch("b2b_crawler.crawl.discovery.fetch_sitemap_entries")
     def test_respects_robots_disallow(self, mock_entries, mock_find, mock_links):
         recent = self.now - timedelta(hours=1)
         mock_entries.return_value = [
