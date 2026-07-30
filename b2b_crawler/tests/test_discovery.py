@@ -71,6 +71,16 @@ class ParseDateTests(unittest.TestCase):
     def test_none_on_garbage(self):
         self.assertIsNone(discovery.parse_date("not a date at all !!"))
 
+    def test_always_returns_tz_aware(self):
+        # A source lastmod with no offset ("2020-01-01") must not come back
+        # naive, or sorting it alongside an offset-bearing date elsewhere
+        # raises "can't compare offset-naive and offset-aware datetimes".
+        naive_source = discovery.parse_date("2020-01-01")
+        aware_source = discovery.parse_date("2026-07-29T10:00:00Z")
+        self.assertIsNotNone(naive_source.tzinfo)
+        self.assertIsNotNone(aware_source.tzinfo)
+        sorted([naive_source, aware_source])  # must not raise
+
 
 class SitemapEntriesTests(unittest.TestCase):
     @patch("b2b_crawler.discovery.fetch")

@@ -12,6 +12,7 @@ Two strategies, tried in order:
 """
 
 import xml.etree.ElementTree as ET
+from datetime import timezone
 from urllib.parse import urljoin, urlparse
 from urllib.robotparser import RobotFileParser
 
@@ -34,13 +35,19 @@ def fetch(url):
 
 
 def parse_date(value):
-    """Best-effort parse of a date string into an aware/naive datetime, or None."""
+    """Best-effort parse of a date string into an aware (UTC-defaulted)
+    datetime, or None. Always returns tz-aware datetimes so callers can
+    freely compare/sort dates gathered from different sources without
+    hitting naive-vs-aware TypeErrors."""
     if not value:
         return None
     try:
-        return dateutil_parser.parse(value)
+        parsed = dateutil_parser.parse(value)
     except (ValueError, OverflowError):
         return None
+    if parsed.tzinfo is None:
+        parsed = parsed.replace(tzinfo=timezone.utc)
+    return parsed
 
 
 def get_robots_parser(base_url):
