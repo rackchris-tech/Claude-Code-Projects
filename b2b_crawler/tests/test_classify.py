@@ -18,9 +18,15 @@ class ClassifyAssetTests(unittest.TestCase):
         self.assertIsNone(classify_asset(None))
 
     def test_does_not_false_match_substring_inside_word(self):
-        # "index" is a report keyword but must not match inside surnames/
-        # slugs like "poindexter" that merely happen to contain it.
-        self.assertIsNone(classify_asset("https://abnormal.ai/customers/stories/jb-poindexter"))
+        # "report" must not match inside unrelated words like "reportedly"
+        # that merely happen to contain it as a substring.
+        self.assertIsNone(classify_asset("https://example.com/blog/customers-reportedly-happy"))
+
+    def test_index_is_not_a_report_keyword(self):
+        # "index" used to be a report keyword, but it false-matched
+        # generic listing/doc pages (e.g. API reference index.html,
+        # release-notes index.html) across large sites, not real reports.
+        self.assertIsNone(classify_asset("https://docs.example.com/release-notes/index.html"))
 
     def test_matches_hyphenated_url_slug(self):
         self.assertEqual(classify_asset("/resources/2026-annual-security-report"), "report")

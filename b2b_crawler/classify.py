@@ -9,7 +9,7 @@ import re
 ASSET_KEYWORDS = [
     ("ebook", ["ebook", "e-book"]),
     ("white paper", ["white paper", "whitepaper"]),
-    ("report", ["report", "benchmark", "index", "survey"]),
+    ("report", ["report", "benchmark", "survey"]),
     ("case study", ["case study", "customer story", "success story"]),
     ("guide", ["guide", "playbook", "toolkit", "checklist"]),
     ("webinar", ["webinar", "on-demand", "on demand"]),
