@@ -1,0 +1,733 @@
+# Remaining crawl targets derived from HubSpot: all unique website domains
+# (by email address) belonging to target_contact = true contacts NOT already
+# covered by target_contacts.yaml's first 100. Built from the full
+# target_contact = true population (2,270 contacts as of the pull), paginated
+# in batches of 200, deduplicated by email domain in first-seen order.
+#
+# No resource_paths are set (724 sites is far too many to hand-verify) - the
+# crawler relies on sitemap discovery plus its generic /resources fallback.
+targets:
+  - {company: "LaunchDarkly", base_url: "https://launchdarkly.com"}
+  - {company: "Visa", base_url: "https://visa.com"}
+  - {company: "HPE", base_url: "https://hpe.com"}
+  - {company: "Uptime Institute", base_url: "https://uptimeinstitute.com"}
+  - {company: "TaskUs", base_url: "https://taskus.com"}
+  - {company: "EVERFI", base_url: "https://everfi.com"}
+  - {company: "Doppler", base_url: "https://doppler.com"}
+  - {company: "Vitally", base_url: "https://vitally.io"}
+  - {company: "Lux Research", base_url: "https://luxresearchinc.com"}
+  - {company: "Within3", base_url: "https://within3.com"}
+  - {company: "Headspace Health", base_url: "https://headspace.com"}
+  - {company: "e2open", base_url: "https://e2open.com"}
+  - {company: "Appfire", base_url: "https://appfire.com"}
+  - {company: "JobNimbus", base_url: "https://jobnimbus.com"}
+  - {company: "Storesight", base_url: "https://storesight.com"}
+  - {company: "C1", base_url: "https://c1.ai"}
+  - {company: "Altruist", base_url: "https://altruist.com"}
+  - {company: "GoCardless", base_url: "https://gocardless.com"}
+  - {company: "CoStar Group", base_url: "https://costargroup.com"}
+  - {company: "Arnica", base_url: "https://arnica.io"}
+  - {company: "ParetoHealth", base_url: "https://paretohealth.com"}
+  - {company: "Schoox", base_url: "https://schoox.com"}
+  - {company: "Veryon", base_url: "https://veryon.com"}
+  - {company: "Pendulum", base_url: "https://pendulumintel.com"}
+  - {company: "ChapsVision", base_url: "https://chapsvision.com"}
+  - {company: "Keepme.ai", base_url: "https://keepme.ai"}
+  - {company: "Udemy", base_url: "https://udemy.com"}
+  - {company: "Origence", base_url: "https://origence.com"}
+  - {company: "S&P Global", base_url: "https://spglobal.com"}
+  - {company: "Aon", base_url: "https://aon.com"}
+  - {company: "Together AI", base_url: "https://together.ai"}
+  - {company: "Lumeris", base_url: "https://lumeris.com"}
+  - {company: "Lexia Learning", base_url: "https://lexialearning.com"}
+  - {company: "FireMon", base_url: "https://firemon.com"}
+  - {company: "ViewShift", base_url: "https://growprogress.ai"}
+  - {company: "Black Kite", base_url: "https://blackkite.com"}
+  - {company: "GRAX", base_url: "https://grax.com"}
+  - {company: "Zentera Systems", base_url: "https://zentera.net"}
+  - {company: "Cambium", base_url: "https://cambiumcarbon.com"}
+  - {company: "Harmonic Security", base_url: "https://harmonic.security"}
+  - {company: "Compass", base_url: "https://compass.com"}
+  - {company: "RSM US", base_url: "https://rsmus.com"}
+  - {company: "PLANSIGHT", base_url: "https://plansight.com"}
+  - {company: "BILL", base_url: "https://hq.bill.com"}
+  - {company: "Reveleer", base_url: "https://reveleer.com"}
+  - {company: "Conduent", base_url: "https://conduent.com"}
+  - {company: "Transit Technologies", base_url: "https://transit-technologies.com"}
+  - {company: "FreedomPay", base_url: "https://freedompay.com"}
+  - {company: "Tekmetric", base_url: "https://tekmetric.com"}
+  - {company: "Rival", base_url: "https://rival-hr.com"}
+  - {company: "The Predictive Index", base_url: "https://predictiveindex.com"}
+  - {company: "Silent Push", base_url: "https://silentpush.com"}
+  - {company: "Watershed", base_url: "https://watershed.com"}
+  - {company: "DTN", base_url: "https://dtn.com"}
+  - {company: "Second Talent", base_url: "https://secondtalent.com"}
+  - {company: "Zendesk", base_url: "https://zendesk.com"}
+  - {company: "Paubox", base_url: "https://paubox.com"}
+  - {company: "Forcepoint", base_url: "https://forcepoint.com"}
+  - {company: "Raft", base_url: "https://raft.ai"}
+  - {company: "Medrio", base_url: "https://marqueeproject.com"}
+  - {company: "ProPharma", base_url: "https://propharmagroup.com"}
+  - {company: "Traction", base_url: "https://tractionco.com"}
+  - {company: "BioSpace", base_url: "https://biospace.com"}
+  - {company: "SOCi", base_url: "https://soci.ai"}
+  - {company: "Linnworks", base_url: "https://linnworks.com"}
+  - {company: "Yooz", base_url: "https://getyooz.com"}
+  - {company: "MetricStream", base_url: "https://metricstream.com"}
+  - {company: "Ziosk", base_url: "https://ziosk.com"}
+  - {company: "Barracuda", base_url: "https://barracuda.com"}
+  - {company: "Radancy", base_url: "https://radancy.com"}
+  - {company: "Earlytrade", base_url: "https://earlytrade.com"}
+  - {company: "Yotpo", base_url: "https://yotpo.com"}
+  - {company: "PromptQL", base_url: "https://promptql.io"}
+  - {company: "SurveyMonkey", base_url: "https://surveymonkey.com"}
+  - {company: "rater8", base_url: "https://rater8.com"}
+  - {company: "Upland Software", base_url: "https://uplandsoftware.com"}
+  - {company: "Ibotta", base_url: "https://ibotta.com"}
+  - {company: "Ingersoll Rand", base_url: "https://irco.com"}
+  - {company: "Pontoon Solutions", base_url: "https://pontoonsolutions.com"}
+  - {company: "NaviStone", base_url: "https://navistone.com"}
+  - {company: "Thales", base_url: "https://thalesgroup.com"}
+  - {company: "Trinnex", base_url: "https://trinnex.io"}
+  - {company: "Infor", base_url: "https://infor.com"}
+  - {company: "Informatica", base_url: "https://informatica.com"}
+  - {company: "Talogy", base_url: "https://talogy.com"}
+  - {company: "Armis", base_url: "https://armis.com"}
+  - {company: "Waystar", base_url: "https://waystar.com"}
+  - {company: "Waystar", base_url: "https://iodinesoftware.com"}
+  - {company: "Konovo", base_url: "https://apollointelligence.net"}
+  - {company: "Enghouse Networks", base_url: "https://enghouse.com"}
+  - {company: "Boast", base_url: "https://boast.ai"}
+  - {company: "Wind River", base_url: "https://windriver.com"}
+  - {company: "AuthZed", base_url: "https://authzed.com"}
+  - {company: "Novant Health", base_url: "https://novanthealth.org"}
+  - {company: "ClearGov", base_url: "https://cleargov.com"}
+  - {company: "Bidnamic", base_url: "https://bidnamic.com"}
+  - {company: "Power/mation", base_url: "https://powermation.com"}
+  - {company: "Opsera", base_url: "https://opsera.ai"}
+  - {company: "Alogent", base_url: "https://alogent.com"}
+  - {company: "Enseo", base_url: "https://enseo.com"}
+  - {company: "Interplay Learning", base_url: "https://interplaylearning.com"}
+  - {company: "Great Minds", base_url: "https://greatminds.org"}
+  - {company: "iCEV", base_url: "https://icevonline.com"}
+  - {company: "Salient Systems", base_url: "https://salientsys.com"}
+  - {company: "Pri-Med", base_url: "https://pri-med.com"}
+  - {company: "Dell Technologies", base_url: "https://dell.com"}
+  - {company: "Pitney Bowes", base_url: "https://pb.com"}
+  - {company: "HealthVerity", base_url: "https://healthverity.com"}
+  - {company: "Miro", base_url: "https://miro.com"}
+  - {company: "Johnson Controls", base_url: "https://jci.com"}
+  - {company: "UiPath", base_url: "https://uipath.com"}
+  - {company: "Quorum", base_url: "https://quorum.us"}
+  - {company: "Medallion", base_url: "https://medallion.co"}
+  - {company: "COMSOL", base_url: "https://comsol.com"}
+  - {company: "Eckoh", base_url: "https://eckoh.com"}
+  - {company: "Vertafore", base_url: "https://vertafore.com"}
+  - {company: "Fleetworthy", base_url: "https://fleetworthy.com"}
+  - {company: "LineSlip Solutions", base_url: "https://lineslipsolutions.com"}
+  - {company: "Circana", base_url: "https://circana.com"}
+  - {company: "PCNA", base_url: "https://pcna.com"}
+  - {company: "ProcureKey", base_url: "https://beyondkey.com"}
+  - {company: "Veeam", base_url: "https://veeam.com"}
+  - {company: "SOVRA", base_url: "https://sovra.com"}
+  - {company: "Mastercard", base_url: "https://mastercard.com"}
+  - {company: "Dragos", base_url: "https://dragos.com"}
+  - {company: "Antithesis", base_url: "https://antithesis.com"}
+  - {company: "HealthStream", base_url: "https://healthstream.com"}
+  - {company: "Reltio", base_url: "https://reltio.com"}
+  - {company: "Abnormal AI", base_url: "https://abnormalsecurity.com"}
+  - {company: "CDW", base_url: "https://cdw.com"}
+  - {company: "Darktrace", base_url: "https://darktrace.com"}
+  - {company: "PKI Solutions", base_url: "https://pkisolutions.com"}
+  - {company: "BeyondTrust", base_url: "https://beyondtrust.com"}
+  - {company: "Atlassian", base_url: "https://atlassian.com"}
+  - {company: "WatchGuard Technologies", base_url: "https://watchguard.com"}
+  - {company: "SpyCloud", base_url: "https://spycloud.com"}
+  - {company: "Blackpoint Cyber", base_url: "https://blackpointcyber.com"}
+  - {company: "Cyera", base_url: "https://cyera.com"}
+  - {company: "Skyflow", base_url: "https://skyflow.com"}
+  - {company: "Zscaler", base_url: "https://zscaler.com"}
+  - {company: "Siemens Healthineers", base_url: "https://siemens-healthineers.com"}
+  - {company: "Ribbon Communications", base_url: "https://rbbn.com"}
+  - {company: "DruidAI", base_url: "https://druidai.com"}
+  - {company: "Zebra Technologies", base_url: "https://zebra.com"}
+  - {company: "Insperity", base_url: "https://insperity.com"}
+  - {company: "Progress", base_url: "https://nexthink.com"}
+  - {company: "Motivosity", base_url: "https://motivosity.com"}
+  - {company: "Eon", base_url: "https://eonhealth.com"}
+  - {company: "Acoustic", base_url: "https://acoustic.com"}
+  - {company: "NAVEX", base_url: "https://navex.com"}
+  - {company: "Unum", base_url: "https://unum.com"}
+  - {company: "KIBO", base_url: "https://kibocommerce.com"}
+  - {company: "PairSoft", base_url: "https://pairsoft.com"}
+  - {company: "BuildOps", base_url: "https://buildops.com"}
+  - {company: "BlueCat", base_url: "https://bluecatnetworks.com"}
+  - {company: "Oracle", base_url: "https://oracle.com"}
+  - {company: "Google", base_url: "https://google.com"}
+  - {company: "Elastic", base_url: "https://elastic.co"}
+  - {company: "Jitterbit", base_url: "https://jitterbit.com"}
+  - {company: "Axonius", base_url: "https://axonius.com"}
+  - {company: "XTIUM", base_url: "https://xtium.com"}
+  - {company: "ABB", base_url: "https://us.abb.com"}
+  - {company: "Intuit", base_url: "https://intuit.com"}
+  - {company: "Monte Carlo", base_url: "https://dynatrace.com"}
+  - {company: "Riverbed Technology", base_url: "https://riverbed.com"}
+  - {company: "Condusiv Technologies", base_url: "https://condusiv.com"}
+  - {company: "Meta", base_url: "https://meta.com"}
+  - {company: "Meta", base_url: "https://fb.com"}
+  - {company: "AgileBlue", base_url: "https://agileblue.com"}
+  - {company: "Inizio", base_url: "https://inizio.com"}
+  - {company: "SundaySky", base_url: "https://sundaysky.com"}
+  - {company: "EXL", base_url: "https://exlservice.com"}
+  - {company: "Shell", base_url: "https://shell.com"}
+  - {company: "LevelBlue", base_url: "https://levelblue.com"}
+  - {company: "Sage", base_url: "https://sage.com"}
+  - {company: "Exaforce", base_url: "https://exaforce.com"}
+  - {company: "TENEX.AI", base_url: "https://tenex.ai"}
+  - {company: "Paraform", base_url: "https://paraform.com"}
+  - {company: "Compa", base_url: "https://compa.ai"}
+  - {company: "401GO", base_url: "https://401go.com"}
+  - {company: "Laserfiche", base_url: "https://laserfiche.com"}
+  - {company: "RemotePass", base_url: "https://remotepass.com"}
+  - {company: "Acuity", base_url: "https://hracuity.com"}
+  - {company: "Benepass", base_url: "https://getbenepass.com"}
+  - {company: "Factorial", base_url: "https://factorialhr.com"}
+  - {company: "Cohere Health", base_url: "https://coherehealth.com"}
+  - {company: "Factorial", base_url: "https://factorial.co"}
+  - {company: "Linx Security", base_url: "https://linxsecurity.io"}
+  - {company: "Saviynt", base_url: "https://saviynt.com"}
+  - {company: "Klaviyo", base_url: "https://klaviyo.com"}
+  - {company: "Deel", base_url: "https://deel.com"}
+  - {company: "Vantaca", base_url: "https://vantaca.com"}
+  - {company: "Vanta", base_url: "https://vanta.com"}
+  - {company: "Drata", base_url: "https://drata.com"}
+  - {company: "Secureframe", base_url: "https://secureframe.com"}
+  - {company: "Extreme Networks", base_url: "https://extremenetworks.com"}
+  - {company: "Narvar", base_url: "https://narvar.com"}
+  - {company: "Vena Solutions", base_url: "https://venasolutions.com"}
+  - {company: "Yoodli", base_url: "https://yoodli.ai"}
+  - {company: "Ambient.ai", base_url: "https://ambient.ai"}
+  - {company: "Gong", base_url: "https://gong.io"}
+  - {company: "Eclypsium", base_url: "https://eclypsium.com"}
+  - {company: "Cisco", base_url: "https://cisco.com"}
+  - {company: "AVEVA", base_url: "https://aveva.com"}
+  - {company: "Talan", base_url: "https://talan.com"}
+  - {company: "PandaDoc", base_url: "https://pandadoc.com"}
+  - {company: "Apono", base_url: "https://apono.io"}
+  - {company: "Bazaarvoice", base_url: "https://bazaarvoice.com"}
+  - {company: "NextGen Healthcare", base_url: "https://nextgen.com"}
+  - {company: "Optiv Inc", base_url: "https://optiv.com"}
+  - {company: "Envoy", base_url: "https://envoy.com"}
+  - {company: "Service Express", base_url: "https://serviceexpress.com"}
+  - {company: "Nuvolo", base_url: "https://nuvolo.com"}
+  - {company: "Zoom", base_url: "https://zoom.us"}
+  - {company: "Zoom", base_url: "https://zoom.com"}
+  - {company: "Thomas", base_url: "https://thomas.co"}
+  - {company: "Sophos", base_url: "https://sophos.com"}
+  - {company: "Boomi", base_url: "https://boomi.com"}
+  - {company: "Lyra Health", base_url: "https://lyrahealth.com"}
+  - {company: "Wolters Kluwer", base_url: "https://wolterskluwer.com"}
+  - {company: "Bloomreach", base_url: "https://bloomreach.com"}
+  - {company: "Momentive Software", base_url: "https://momentivesoftware.com"}
+  - {company: "NewCore", base_url: "https://newcore.com"}
+  - {company: "Precisely", base_url: "https://precisely.com"}
+  - {company: "HRSoft", base_url: "https://hrsoft.com"}
+  - {company: "Bark", base_url: "https://bark.us"}
+  - {company: "Planful", base_url: "https://planful.com"}
+  - {company: "Rockwell Automation", base_url: "https://rockwellautomation.com"}
+  - {company: "Eon.io", base_url: "https://eon.io"}
+  - {company: "Black Duck", base_url: "https://blackduck.com"}
+  - {company: "Nectar", base_url: "https://nectarhr.com"}
+  - {company: "Workato", base_url: "https://workato.com"}
+  - {company: "Onyx Security", base_url: "https://onyx.security"}
+  - {company: "delight.ai", base_url: "https://delight.ai"}
+  - {company: "AbsenceSoft", base_url: "https://absencesoft.com"}
+  - {company: "Fin", base_url: "https://fin.ai"}
+  - {company: "Appian Corporation", base_url: "https://appian.com"}
+  - {company: "Specright", base_url: "https://specright.com"}
+  - {company: "Infinidat", base_url: "https://infinidat.com"}
+  - {company: "Imply", base_url: "https://imply.io"}
+  - {company: "Lattice", base_url: "https://lattice.com"}
+  - {company: "Braze", base_url: "https://braze.com"}
+  - {company: "Intelex Technologies", base_url: "https://intelex.com"}
+  - {company: "Nintex", base_url: "https://nintex.com"}
+  - {company: "Delinea", base_url: "https://delinea.com"}
+  - {company: "Softchoice", base_url: "https://softchoice.com"}
+  - {company: "Egnyte", base_url: "https://egnyte.com"}
+  - {company: "Hitachi Vantara", base_url: "https://hitachivantara.com"}
+  - {company: "Syndigo", base_url: "https://syndigo.com"}
+  - {company: "Greenlight Guru", base_url: "https://greenlight.guru"}
+  - {company: "Protegrity", base_url: "https://protegrity.com"}
+  - {company: "Redpoint Global", base_url: "https://redpointglobal.com"}
+  - {company: "PayJunction", base_url: "https://payjunction.com"}
+  - {company: "VulnCheck", base_url: "https://vulncheck.com"}
+  - {company: "Viz.ai", base_url: "https://viz.ai"}
+  - {company: "Vidyard", base_url: "https://vidyard.com"}
+  - {company: "Asimily", base_url: "https://asimily.com"}
+  - {company: "Proton.ai", base_url: "https://proton.ai"}
+  - {company: "TigerData", base_url: "https://tigerdata.com"}
+  - {company: "Prologis", base_url: "https://prologis.com"}
+  - {company: "Quartile", base_url: "https://quartile.com"}
+  - {company: "Gainsight", base_url: "https://gainsight.com"}
+  - {company: "Guild", base_url: "https://guild.com"}
+  - {company: "TD SYNNEX", base_url: "https://dlt.com"}
+  - {company: "CLEAR", base_url: "https://clearme.com"}
+  - {company: "SandboxAQ", base_url: "https://sandboxaq.com"}
+  - {company: "Dash", base_url: "https://dash.app"}
+  - {company: "Otto", base_url: "https://otto.vet"}
+  - {company: "SCRAM Systems", base_url: "https://scramsystems.com"}
+  - {company: "TeamViewer EMEA", base_url: "https://teamviewer.com"}
+  - {company: "LearnUpon", base_url: "https://learnupon.com"}
+  - {company: "Theta Lake", base_url: "https://thetalake.com"}
+  - {company: "Higharc", base_url: "https://higharc.com"}
+  - {company: "Innodata", base_url: "https://innodata.com"}
+  - {company: "SQUIRE", base_url: "https://getsquire.com"}
+  - {company: "Livtech", base_url: "https://livtech.com"}
+  - {company: "Tai Software", base_url: "https://tai-software.com"}
+  - {company: "Imagine360", base_url: "https://imagine360.com"}
+  - {company: "TD SYNNEX", base_url: "https://tdsynnex.com"}
+  - {company: "Dataiku", base_url: "https://dataiku.com"}
+  - {company: "Veracode", base_url: "https://veracode.com"}
+  - {company: "Druva", base_url: "https://druva.com"}
+  - {company: "LumApps", base_url: "https://lumapps.com"}
+  - {company: "AlphaSense", base_url: "https://alpha-sense.com"}
+  - {company: "Glean", base_url: "https://glean.com"}
+  - {company: "WPP Media", base_url: "https://wppmedia.com"}
+  - {company: "Sovos", base_url: "https://sovos.com"}
+  - {company: "Freshpaint", base_url: "https://freshpaint.io"}
+  - {company: "InterSystems", base_url: "https://intersystems.com"}
+  - {company: "SurePoint Technologies", base_url: "https://surepoint.com"}
+  - {company: "Botify", base_url: "https://botify.com"}
+  - {company: "1upHealth", base_url: "https://1up.health"}
+  - {company: "Box", base_url: "https://box.com"}
+  - {company: "Virtusa", base_url: "https://virtusa.com"}
+  - {company: "Rubrik", base_url: "https://rubrik.com"}
+  - {company: "ATRIUM", base_url: "https://atrium.ai"}
+  - {company: "CGI", base_url: "https://cgi.com"}
+  - {company: "Vonage", base_url: "https://vonage.com"}
+  - {company: "HP", base_url: "https://hp.com"}
+  - {company: "Wipro", base_url: "https://wipro.com"}
+  - {company: "DXC Technology", base_url: "https://dxc.com"}
+  - {company: "ADP", base_url: "https://adp.com"}
+  - {company: "Datadog", base_url: "https://datadoghq.com"}
+  - {company: "Imagine360", base_url: "https://elapservices.com"}
+  - {company: "Risk Placement Services", base_url: "https://rpsins.com"}
+  - {company: "Prophix", base_url: "https://prophix.com"}
+  - {company: "MindBridge", base_url: "https://mindbridge.ai"}
+  - {company: "7AI", base_url: "https://7ai.com"}
+  - {company: "8am", base_url: "https://8am.com"}
+  - {company: "Dovetail", base_url: "https://dovetail.com"}
+  - {company: "Skillsoft", base_url: "https://skillsoft.com"}
+  - {company: "Versa Networks", base_url: "https://versa-networks.com"}
+  - {company: "Skyhigh Security", base_url: "https://skyhighsecurity.com"}
+  - {company: "Tanium", base_url: "https://tanium.com"}
+  - {company: "Samsara", base_url: "https://samsara.com"}
+  - {company: "Collibra", base_url: "https://collibra.com"}
+  - {company: "Reputation", base_url: "https://reputation.com"}
+  - {company: "Sonar", base_url: "https://sonarsource.com"}
+  - {company: "Sisense", base_url: "https://sisense.com"}
+  - {company: "Brightmine", base_url: "https://brightmine.com"}
+  - {company: "Abode", base_url: "https://abodehr.com"}
+  - {company: "Cloudsmith", base_url: "https://cloudsmith.com"}
+  - {company: "Gigamon", base_url: "https://gigamon.com"}
+  - {company: "OpenAI", base_url: "https://openai.com"}
+  - {company: "mabl", base_url: "https://mabl.com"}
+  - {company: "Kyndryl", base_url: "https://kyndryl.com"}
+  - {company: "Varonis", base_url: "https://varonis.com"}
+  - {company: "Cloudinary", base_url: "https://cloudinary.com"}
+  - {company: "Ricoh Corporation", base_url: "https://ricoh-usa.com"}
+  - {company: "Verint", base_url: "https://verint.com"}
+  - {company: "Amplifier Security", base_url: "https://amplifiersecurity.com"}
+  - {company: "Tines", base_url: "https://tines.com"}
+  - {company: "Dayforce", base_url: "https://dayforce.com"}
+  - {company: "Azul Systems", base_url: "https://azul.com"}
+  - {company: "Cvent", base_url: "https://cvent.com"}
+  - {company: "Algolia", base_url: "https://algolia.com"}
+  - {company: "SixFifty", base_url: "https://sixfifty.com"}
+  - {company: "Qualcomm", base_url: "https://qualcomm.com"}
+  - {company: "Brightmine", base_url: "https://husky.neu.edu"}
+  - {company: "Syntax", base_url: "https://syntax.com"}
+  - {company: "Genetec", base_url: "https://genetec.com"}
+  - {company: "KPMG", base_url: "https://kpmg.ca"}
+  - {company: "EDB", base_url: "https://enterprisedb.com"}
+  - {company: "Fortinet", base_url: "https://fortinet.com"}
+  - {company: "CrowdStrike", base_url: "https://crowdstrike.com"}
+  - {company: "Deloitte", base_url: "https://deloitte.com"}
+  - {company: "Capgemini", base_url: "https://capgemini.com"}
+  - {company: "Red Hat", base_url: "https://redhat.com"}
+  - {company: "Tidal Cyber", base_url: "https://tidalcyber.com"}
+  - {company: "Showpad", base_url: "https://showpad.com"}
+  - {company: "NTT DATA", base_url: "https://global.ntt"}
+  - {company: "Camunda", base_url: "https://camunda.com"}
+  - {company: "Nutanix", base_url: "https://nutanix.com"}
+  - {company: "Harver", base_url: "https://harver.com"}
+  - {company: "MariaDB", base_url: "https://mariadb.com"}
+  - {company: "SheerID", base_url: "https://sheerid.com"}
+  - {company: "Hipp Health", base_url: "https://hipp.health"}
+  - {company: "Lean Data", base_url: "https://leandata.com"}
+  - {company: "Infios", base_url: "https://infios.com"}
+  - {company: "F5", base_url: "https://f5.com"}
+  - {company: "Wiz EMEA", base_url: "https://wiz.io"}
+  - {company: "HubSync", base_url: "https://hubsync.com"}
+  - {company: "Johnson Controls", base_url: "https://johnsoncontrols.com"}
+  - {company: "Yottaa", base_url: "https://yottaa.com"}
+  - {company: "Airtable", base_url: "https://airtable.com"}
+  - {company: "Handshake", base_url: "https://joinhandshake.com"}
+  - {company: "Safetica", base_url: "https://safetica.com"}
+  - {company: "Holm Security", base_url: "https://holmsecurity.com"}
+  - {company: "Fastly", base_url: "https://fastly.com"}
+  - {company: "Garner Health", base_url: "https://getgarner.com"}
+  - {company: "NICE", base_url: "https://nice.com"}
+  - {company: "OneSignal", base_url: "https://onesignal.com"}
+  - {company: "AppZen", base_url: "https://appzen.com"}
+  - {company: "Flexential", base_url: "https://flexential.com"}
+  - {company: "Avaya", base_url: "https://avaya.com"}
+  - {company: "Paylocity", base_url: "https://paylocity.com"}
+  - {company: "JFrog", base_url: "https://jfrog.com"}
+  - {company: "Applitools", base_url: "https://applitools.com"}
+  - {company: "Talkdesk", base_url: "https://talkdesk.com"}
+  - {company: "Tenable", base_url: "https://tenable.com"}
+  - {company: "IQVIA", base_url: "https://iqvia.com"}
+  - {company: "BlueStar", base_url: "https://bluestarinc.com"}
+  - {company: "Fuel.AI", base_url: "https://gofuel.ai"}
+  - {company: "Lansweeper", base_url: "https://lansweeper.com"}
+  - {company: "DoorDash", base_url: "https://doordash.com"}
+  - {company: "Clearco", base_url: "https://clear.co"}
+  - {company: "Globality", base_url: "https://globality.com"}
+  - {company: "Greenhouse Software Inc.", base_url: "https://greenhouse.com"}
+  - {company: "Brinqa", base_url: "https://brinqa.com"}
+  - {company: "Confluent", base_url: "https://confluent.io"}
+  - {company: "SAS", base_url: "https://sas.com"}
+  - {company: "Stable", base_url: "https://usestable.com"}
+  - {company: "eSentire", base_url: "https://esentire.com"}
+  - {company: "Harness", base_url: "https://harness.io"}
+  - {company: "Digitate", base_url: "https://digitate.com"}
+  - {company: "Lyft", base_url: "https://lyft.com"}
+  - {company: "Uber", base_url: "https://uber.com"}
+  - {company: "Personify Health", base_url: "https://personifyhealth.com"}
+  - {company: "Zeta Global", base_url: "https://zetaglobal.com"}
+  - {company: "Zywave", base_url: "https://zywave.com"}
+  - {company: "Notion", base_url: "https://notion.com"}
+  - {company: "Consero Global", base_url: "https://conseroglobal.com"}
+  - {company: "GoDocs", base_url: "https://godocs.com"}
+  - {company: "Chainguard", base_url: "https://chainguard.dev"}
+  - {company: "KnowBe4", base_url: "https://knowbe4.com"}
+  - {company: "Progyny", base_url: "https://progyny.com"}
+  - {company: "First Advantage", base_url: "https://fadv.com"}
+  - {company: "Simeio", base_url: "https://simeio.com"}
+  - {company: "Schneider Electric", base_url: "https://se.com"}
+  - {company: "Celonis", base_url: "https://celonis.com"}
+  - {company: "Anthropic", base_url: "https://anthropic.com"}
+  - {company: "SUSE", base_url: "https://suse.com"}
+  - {company: "Splunk", base_url: "https://splunk.com"}
+  - {company: "CalAmp", base_url: "https://calamp.com"}
+  - {company: "Five9", base_url: "https://five9.com"}
+  - {company: "Island", base_url: "https://island.io"}
+  - {company: "PayPal", base_url: "https://paypal.com"}
+  - {company: "Shopify", base_url: "https://shopify.com"}
+  - {company: "Hyland", base_url: "https://hyland.com"}
+  - {company: "Pluralsight", base_url: "https://pluralsight.com"}
+  - {company: "Spinnaker Support", base_url: "https://spinnakersupport.com"}
+  - {company: "Lenovo", base_url: "https://lenovo.com"}
+  - {company: "DataRobot", base_url: "https://datarobot.com"}
+  - {company: "Brex", base_url: "https://brex.com"}
+  - {company: "Nerdio", base_url: "https://getnerdio.com"}
+  - {company: "CoreLogic", base_url: "https://corelogic.com"}
+  - {company: "Dassault Systems", base_url: "https://3ds.com"}
+  - {company: "UKG", base_url: "https://ukg.com"}
+  - {company: "Cornerstone OnDemand", base_url: "https://csod.com"}
+  - {company: "Auctane", base_url: "https://auctane.com"}
+  - {company: "Pricefx", base_url: "https://pricefx.com"}
+  - {company: "Pricefx", base_url: "https://pricefx.eu"}
+  - {company: "Bottomline Technologies", base_url: "https://bottomline.com"}
+  - {company: "B2B Marketing", base_url: "https://gamma.app"}
+  - {company: "ORO Labs", base_url: "https://orolabs.ai"}
+  - {company: "Clio", base_url: "https://clio.com"}
+  - {company: "Anaconda", base_url: "https://anaconda.com"}
+  - {company: "Stripe", base_url: "https://stripe.com"}
+  - {company: "Contentful", base_url: "https://contentful.com"}
+  - {company: "Vertex", base_url: "https://vertexinc.com"}
+  - {company: "Luxid", base_url: "https://luxidgroup.com"}
+  - {company: "Esri", base_url: "https://esri.com"}
+  - {company: "AtScale", base_url: "https://atscale.com"}
+  - {company: "TransUnion", base_url: "https://transunion.com"}
+  - {company: "Pigment", base_url: "https://gopigment.com"}
+  - {company: "NINJIO Cybersecurity Awareness Training", base_url: "https://ninjio.com"}
+  - {company: "ConnectWise", base_url: "https://connectwise.com"}
+  - {company: "Kaseya", base_url: "https://kaseya.com"}
+  - {company: "Datto", base_url: "https://datto.com"}
+  - {company: "Workhuman", base_url: "https://workhuman.com"}
+  - {company: "National Instruments", base_url: "https://ni.com"}
+  - {company: "Check Point Software", base_url: "https://checkpoint.com"}
+  - {company: "Rocket Software", base_url: "https://rocketsoftware.com"}
+  - {company: "Comcast Business", base_url: "https://comcast.com"}
+  - {company: "T-Mobile", base_url: "https://t-mobile.com"}
+  - {company: "OpenText", base_url: "https://opentext.com"}
+  - {company: "BMC Software", base_url: "https://bmc.com"}
+  - {company: "Figma", base_url: "https://figma.com"}
+  - {company: "SentinelOne", base_url: "https://sentinelone.com"}
+  - {company: "CyberArk", base_url: "https://cyberark.com"}
+  - {company: "Proofpoint", base_url: "https://proofpoint.com"}
+  - {company: "American Express Global Business Travel", base_url: "https://amexgbt.com"}
+  - {company: "American Express Global Business Travel", base_url: "https://amexglobalbusinesstravel.com"}
+  - {company: "Teamwork.com EMEA", base_url: "https://teamwork.com"}
+  - {company: "GoTo", base_url: "https://goto.com"}
+  - {company: "Exabeam", base_url: "https://exabeam.com"}
+  - {company: "Rimini Street", base_url: "https://riministreet.com"}
+  - {company: "Workday", base_url: "https://workday.com"}
+  - {company: "Arizent", base_url: "https://arizent.com"}
+  - {company: "Advanced Micro Devices", base_url: "https://amd.com"}
+  - {company: "ROI·DNA", base_url: "https://roidna.com"}
+  - {company: "Prove", base_url: "https://prove.com"}
+  - {company: "Hightouch", base_url: "https://hightouch.com"}
+  - {company: "Automox", base_url: "https://automox.com"}
+  - {company: "Synthesia", base_url: "https://synthesia.io"}
+  - {company: "Routable", base_url: "https://routable.com"}
+  - {company: "TSL Marketing", base_url: "https://tslmarketing.com"}
+  - {company: "Siemens", base_url: "https://siemens.com"}
+  - {company: "Fable", base_url: "https://makeitfable.com"}
+  - {company: "FastSpring", base_url: "https://fastspring.com"}
+  - {company: "Rapid7", base_url: "https://rapid7.com"}
+  - {company: "Relias", base_url: "https://relias.com"}
+  - {company: "Todyl", base_url: "https://todyl.com"}
+  - {company: "Vector Solutions", base_url: "https://vectorsolutions.com"}
+  - {company: "White Cup", base_url: "https://whitecupsolutions.com"}
+  - {company: "Xactly Corp", base_url: "https://xactlycorp.com"}
+  - {company: "Blues", base_url: "https://blues.com"}
+  - {company: "Glance", base_url: "https://glance.cx"}
+  - {company: "Snowflake", base_url: "https://snowflake.com"}
+  - {company: "Blackhawk Network", base_url: "https://blackhawknetwork.com"}
+  - {company: "Coursera", base_url: "https://coursera.org"}
+  - {company: "Motus", base_url: "https://motus.com"}
+  - {company: "ArmorCode", base_url: "https://armorcode.com"}
+  - {company: "Securly", base_url: "https://securly.com"}
+  - {company: "Wistia", base_url: "https://wistia.com"}
+  - {company: "N-able", base_url: "https://n-able.com"}
+  - {company: "Minimus", base_url: "https://minimus.io"}
+  - {company: "Axiad", base_url: "https://axiad.com"}
+  - {company: "ADYEN", base_url: "https://adyen.com"}
+  - {company: "FICO", base_url: "https://fico.com"}
+  - {company: "Elisity", base_url: "https://elisity.com"}
+  - {company: "Wingspan", base_url: "https://wingspan.app"}
+  - {company: "Sumo Logic", base_url: "https://sumologic.com"}
+  - {company: "Productboard", base_url: "https://productboard.com"}
+  - {company: "Invoca", base_url: "https://invoca.com"}
+  - {company: "SonicWall", base_url: "https://sonicwall.com"}
+  - {company: "Icertis", base_url: "https://icertis.com"}
+  - {company: "CrashPlan", base_url: "https://crashplan.com"}
+  - {company: "ModMed", base_url: "https://modmed.com"}
+  - {company: "Quadient", base_url: "https://quadient.com"}
+  - {company: "DDN", base_url: "https://ddn.com"}
+  - {company: "Uplight", base_url: "https://uplight.com"}
+  - {company: "Vimeo", base_url: "https://vimeo.com"}
+  - {company: "Bluebeam", base_url: "https://bluebeam.com"}
+  - {company: "BirdEye Inc", base_url: "https://birdeye.com"}
+  - {company: "Affinity", base_url: "https://affinity.co"}
+  - {company: "Mitel", base_url: "https://mitel.com"}
+  - {company: "ESET North America", base_url: "https://eset.com"}
+  - {company: "Anaplan", base_url: "https://anaplan.com"}
+  - {company: "Ikigai", base_url: "https://ikigailabs.io"}
+  - {company: "Whistic", base_url: "https://whistic.com"}
+  - {company: "Pacvue", base_url: "https://pacvue.com"}
+  - {company: "ThoughtSpot", base_url: "https://thoughtspot.com"}
+  - {company: "Flare", base_url: "https://flare.io"}
+  - {company: "Keep Aware", base_url: "https://keepaware.com"}
+  - {company: "Paytronix", base_url: "https://paytronix.com"}
+  - {company: "Thinkific", base_url: "https://thinkific.com"}
+  - {company: "SolarWinds", base_url: "https://solarwinds.com"}
+  - {company: "ScalePad", base_url: "https://scalepad.com"}
+  - {company: "Navan", base_url: "https://navan.com"}
+  - {company: "Komprise", base_url: "https://komprise.com"}
+  - {company: "moi-global.com", base_url: "https://moi-global.com"}
+  - {company: "Permiso Security", base_url: "https://permiso.io"}
+  - {company: "Planisware", base_url: "https://planisware.com"}
+  - {company: "Upwind Security", base_url: "https://upwind.io"}
+  - {company: "Orca Security", base_url: "https://orca.security"}
+  - {company: "Ultimo", base_url: "https://ultimo.com"}
+  - {company: "NetSPI", base_url: "https://netspi.com"}
+  - {company: "OutSystems", base_url: "https://outsystems.com"}
+  - {company: "Expana", base_url: "https://expanamarkets.com"}
+  - {company: "MentorcliQ", base_url: "https://mentorcliq.com"}
+  - {company: "Pluralsight", base_url: "https://plurasight.com"}
+  - {company: "ExtraHop", base_url: "https://extrahop.com"}
+  - {company: "Epicor", base_url: "https://epicor.com"}
+  - {company: "Iron Mountain", base_url: "https://ironmountain.com"}
+  - {company: "Arctic Wolf Networks", base_url: "https://arcticwolf.com"}
+  - {company: "LaunchDarkly", base_url: "https://spotnana.com"}
+  - {company: "Wenger Corporation", base_url: "https://wengercorp.com"}
+  - {company: "Moveworks", base_url: "https://moveworks.com"}
+  - {company: "Apryse", base_url: "https://apryse.com"}
+  - {company: "Apploi", base_url: "https://apploi.com"}
+  - {company: "coalfire.com", base_url: "https://coalfire.com"}
+  - {company: "American Express", base_url: "https://aexp.com"}
+  - {company: "Huntress", base_url: "https://huntresslabs.com"}
+  - {company: "alchemer.com", base_url: "https://alchemer.com"}
+  - {company: "Alcatraz", base_url: "https://alcatraz.ai"}
+  - {company: "Aidoc", base_url: "https://aidoc.com"}
+  - {company: "BigPanda", base_url: "https://bigpanda.io"}
+  - {company: "Adelaide Metrics", base_url: "https://adelaidemetrics.com"}
+  - {company: "Achievers", base_url: "https://achievers.com"}
+  - {company: "Pure Storage", base_url: "https://purestorage.com"}
+  - {company: "FIS", base_url: "https://fisglobal.com"}
+  - {company: "8x8", base_url: "https://8x8.com"}
+  - {company: "Tipalti", base_url: "https://tipalti.com"}
+  - {company: "Huntress", base_url: "https://huntress.com"}
+  - {company: "Planview", base_url: "https://planview.com"}
+  - {company: "Freshworks", base_url: "https://freshworks.com"}
+  - {company: "Cockroach Labs", base_url: "https://cockroachlabs.com"}
+  - {company: "Gitlab", base_url: "https://gitlab.com"}
+  - {company: "Getty Images", base_url: "https://gettyimages.com"}
+  - {company: "CivicPlus", base_url: "https://civicplus.com"}
+  - {company: "Dialpad", base_url: "https://dialpad.com"}
+  - {company: "Webex", base_url: "https://webex.com"}
+  - {company: "Culture Amp", base_url: "https://cultureamp.com"}
+  - {company: "Cohesity", base_url: "https://cohesity.com"}
+  - {company: "CloudBees", base_url: "https://cloudbees.com"}
+  - {company: "Cato Networks", base_url: "https://catonetworks.com"}
+  - {company: "Blackbaud", base_url: "https://blackbaud.com"}
+  - {company: "bigid.com", base_url: "https://bigid.com"}
+  - {company: "BambooHR", base_url: "https://bamboohr.com"}
+  - {company: "Auvik", base_url: "https://auvik.com"}
+  - {company: "Aras", base_url: "https://aras.com"}
+  - {company: "AlayaCare", base_url: "https://alayacare.com"}
+  - {company: "amsive.com", base_url: "https://amsive.com"}
+  - {company: "1Password", base_url: "https://1password.com"}
+  - {company: "ScanSource", base_url: "https://scansource.com"}
+  - {company: "Scale Computing", base_url: "https://scalecomputing.com"}
+  - {company: "backbase.com", base_url: "https://backbase.com"}
+  - {company: "Kx Systems", base_url: "https://kx.com"}
+  - {company: "Cornerstone OnDemand", base_url: "https://cornerstoneondemand.com"}
+  - {company: "MURAL", base_url: "https://mural.co"}
+  - {company: "NTT Data Group", base_url: "https://nttdata.com"}
+  - {company: "Wasabi", base_url: "https://wasabi.com"}
+  - {company: "Brightwheel", base_url: "https://mybrightwheel.com"}
+  - {company: "Rackspace Technology", base_url: "https://rackspace.com"}
+  - {company: "AuditBoard", base_url: "https://auditboard.com"}
+  - {company: "lastpass.com", base_url: "https://lastpass.com"}
+  - {company: "hirevue.com", base_url: "https://hirevue.com"}
+  - {company: "observe.ai", base_url: "https://observe.ai"}
+  - {company: "SHI", base_url: "https://shi.com"}
+  - {company: "Awardco", base_url: "https://awardco.com"}
+  - {company: "Cloudflare", base_url: "https://cloudflare.com"}
+  - {company: "Netskope", base_url: "https://netskope.com"}
+  - {company: "DataRobot", base_url: "https://redwood.com"}
+  - {company: "BlackLine", base_url: "https://blackline.com"}
+  - {company: "BILL", base_url: "https://bill.com"}
+  - {company: "Schneider Electric", base_url: "https://schneider-electric.com"}
+  - {company: "A10 Networks", base_url: "https://a10networks.com"}
+  - {company: "Hinge Health", base_url: "https://hingehealth.com"}
+  - {company: "A10 Networks", base_url: "https://qumulo.com"}
+  - {company: "Databricks", base_url: "https://databricks.com"}
+  - {company: "MessageGears", base_url: "https://messagegears.com"}
+  - {company: "iProspect", base_url: "https://iprospect.com"}
+  - {company: "IBM", base_url: "https://ibm.com"}
+  - {company: "HackerOne", base_url: "https://hackerone.com"}
+  - {company: "ZoomInfo", base_url: "https://vision33.com"}
+  - {company: "Lumen", base_url: "https://lumen.com"}
+  - {company: "TeamDynamix", base_url: "https://teamdynamix.com"}
+  - {company: "Accruent", base_url: "https://accruent.com"}
+  - {company: "Medely", base_url: "https://medely.com"}
+  - {company: "Thermo Fisher Scientific", base_url: "https://thermofisher.com"}
+  - {company: "Arcesium", base_url: "https://arcesium.com"}
+  - {company: "PROS", base_url: "https://pros.com"}
+  - {company: "NetApp", base_url: "https://netapp.com"}
+  - {company: "PagerDuty", base_url: "https://pagerduty.com"}
+  - {company: "Login VSI", base_url: "https://loginvsi.com"}
+  - {company: "Red River", base_url: "https://redriver.com"}
+  - {company: "Twilio", base_url: "https://twilio.com"}
+  - {company: "Sedgwick", base_url: "https://sedgwick.com"}
+  - {company: "Posh", base_url: "https://posh.ai"}
+  - {company: "Schneider Electric", base_url: "https://scheider-electric.com"}
+  - {company: "Acquia", base_url: "https://acquia.com"}
+  - {company: "NICE", base_url: "https://niceincontact.com"}
+  - {company: "Dataiku", base_url: "https://alteryx.com"}
+  - {company: "Apptio", base_url: "https://apptio.com"}
+  - {company: "Indeed", base_url: "https://contractor.indeed.com"}
+  - {company: "IBM", base_url: "https://ar.ibm.com"}
+  - {company: "rapidscale.net", base_url: "https://rapidscale.net"}
+  - {company: "insight.com", base_url: "https://insight.com"}
+  - {company: "gep.com", base_url: "https://gep.com"}
+  - {company: "missioncloud.com", base_url: "https://missioncloud.com"}
+  - {company: "kronos.com", base_url: "https://kronos.com"}
+  - {company: "Just Global", base_url: "https://justglobal.com"}
+  - {company: "Deltek", base_url: "https://deltek.com"}
+  - {company: "centricsoftware.com", base_url: "https://centricsoftware.com"}
+  - {company: "InStride", base_url: "https://chime.com"}
+  - {company: "feedzai.com", base_url: "https://feedzai.com"}
+  - {company: "worldpay.com", base_url: "https://worldpay.com"}
+  - {company: "getdbt.com", base_url: "https://getdbt.com"}
+  - {company: "connection.com", base_url: "https://connection.com"}
+  - {company: "gusto.com", base_url: "https://gusto.com"}
+  - {company: "bringg.com", base_url: "https://bringg.com"}
+  - {company: "illumio.com", base_url: "https://illumio.com"}
+  - {company: "studionorth.com", base_url: "https://studionorth.com"}
+  - {company: "AWS", base_url: "https://initiative.com"}
+  - {company: "Dayforce", base_url: "https://ceridian.com"}
+  - {company: "Flexera", base_url: "https://flexerasoftware.com"}
+  - {company: "Billtrust", base_url: "https://billtrust.com"}
+  - {company: "Toast", base_url: "https://toasttab.com"}
+  - {company: "SecureAuth", base_url: "https://secureauth.com"}
+  - {company: "FISERV", base_url: "https://fiserv.com"}
+  - {company: "Velocity Global", base_url: "https://velocityglobal.com"}
+  - {company: "ServiceNow", base_url: "https://service-now.com"}
+  - {company: "Confluent", base_url: "https://confluent.com"}
+  - {company: "Litmos", base_url: "https://litmos.com"}
+  - {company: "Menlo Security", base_url: "https://menlosecurity.com"}
+  - {company: "Riskified", base_url: "https://riskified.com"}
+  - {company: "Chargebee", base_url: "https://chargebee.com"}
+  - {company: "Checkmarx", base_url: "https://checkmarx.com"}
+  - {company: "Modern Health", base_url: "https://joinmodernhealth.com"}
+  - {company: "Sprinklr", base_url: "https://sprinklr.com"}
+  - {company: "TraceLink", base_url: "https://tracelink.com"}
+  - {company: "Heimdal EMEA", base_url: "https://heimdalsecurity.com"}
+  - {company: "verizon.com", base_url: "https://verizon.com"}
+  - {company: "genesys.com", base_url: "https://genesys.com"}
+  - {company: "mastercontrol.com", base_url: "https://mastercontrol.com"}
+  - {company: "abbyy.com", base_url: "https://abbyy.com"}
+  - {company: "omnicell.com", base_url: "https://omnicell.com"}
+  - {company: "DocuSign", base_url: "https://docusign.com"}
+  - {company: "cision.com", base_url: "https://cision.com"}
+  - {company: "symphonytalent.com", base_url: "https://symphonytalent.com"}
+  - {company: "montecarlodata.com", base_url: "https://montecarlodata.com"}
+  - {company: "workiva.com", base_url: "https://workiva.com"}
+  - {company: "verizonconnect.com", base_url: "https://verizonconnect.com"}
+  - {company: "assent.com", base_url: "https://assent.com"}
+  - {company: "Tebra", base_url: "https://tebra.com"}
+  - {company: "eunasolutions.com", base_url: "https://eunasolutions.com"}
+  - {company: "elasticpath.com", base_url: "https://elasticpath.com"}
+  - {company: "workfusion.com", base_url: "https://workfusion.com"}
+  - {company: "Factset", base_url: "https://greenlight.com"}
+  - {company: "galileo-ft.com", base_url: "https://galileo-ft.com"}
+  - {company: "bullhorn.com", base_url: "https://bullhorn.com"}
+  - {company: "Infoblox", base_url: "https://infoblox.com"}
+  - {company: "optimizely.com", base_url: "https://optimizely.com"}
+  - {company: "verizonwireless.com", base_url: "https://verizonwireless.com"}
+  - {company: "commvault.com", base_url: "https://commvault.com"}
+  - {company: "growth.stripe.com", base_url: "https://growth.stripe.com"}
+  - {company: "Oracle", base_url: "https://netsuite.com"}
+  - {company: "sitetracker.com", base_url: "https://sitetracker.com"}
+  - {company: "synopsys.com", base_url: "https://synopsys.com"}
+  - {company: "squareup.com", base_url: "https://squareup.com"}
+  - {company: "tinuiti.com", base_url: "https://tinuiti.com"}
+  - {company: "instructure.com", base_url: "https://instructure.com"}
+  - {company: "ifs.com", base_url: "https://ifs.com"}
+  - {company: "Wrapbook", base_url: "https://wrapbook.com"}
+  - {company: "isaca.org", base_url: "https://isaca.org"}
+  - {company: "graylog.com", base_url: "https://graylog.com"}
+  - {company: "eptura.com", base_url: "https://eptura.com"}
+  - {company: "qlik.com", base_url: "https://qlik.com"}
+  - {company: "SailPoint", base_url: "https://sailpoint.com"}
+  - {company: "team.wrike.com", base_url: "https://team.wrike.com"}
+  - {company: "jedox.com", base_url: "https://jedox.com"}
+  - {company: "sharpusa.com", base_url: "https://sharpusa.com"}
+  - {company: "quickbase.com", base_url: "https://quickbase.com"}
+  - {company: "Digital Realty", base_url: "https://digitalrealty.com"}
+  - {company: "eci.com", base_url: "https://eci.com"}
+  - {company: "netscout.com", base_url: "https://netscout.com"}
+  - {company: "avalara.com", base_url: "https://avalara.com"}
+  - {company: "dropbox.com", base_url: "https://dropbox.com"}
+  - {company: "Lucid", base_url: "https://lucidchart.com"}
+  - {company: "pax8.com", base_url: "https://pax8.com"}
+  - {company: "everbridge.com", base_url: "https://everbridge.com"}
+  - {company: "tricentis.com", base_url: "https://tricentis.com"}
+  - {company: "dominodatalab.com", base_url: "https://dominodatalab.com"}
