@@ -72,7 +72,9 @@ def find_sitemap_urls(base_url, robots_parser=None):
         if resp.status_code == 200:
             for line in resp.text.splitlines():
                 if line.strip().lower().startswith("sitemap:"):
-                    sitemaps.append(line.split(":", 1)[1].strip())
+                    # Spec says this should always be absolute, but some
+                    # sites (e.g. relative "Sitemap: /sitemap.xml") don't.
+                    sitemaps.append(urljoin(base_url, line.split(":", 1)[1].strip()))
     except requests.RequestException:
         pass
     if not sitemaps:

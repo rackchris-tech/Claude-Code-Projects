@@ -22,8 +22,8 @@ targets:
     resource_paths: [/resources.html]
 
   - company: Abnormal AI
-    base_url: https://abnormalai.com
-    resource_paths: [/resources/]
+    base_url: https://abnormal.ai
+    resource_paths: [/resources/category/white-papers, /resources/category/webinars]
 
   - company: Red Hat
     base_url: https://www.redhat.com

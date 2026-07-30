@@ -31,6 +31,33 @@ def _fake_response(status_code=200, content=b"", text=""):
     return resp
 
 
+class FindSitemapUrlsTests(unittest.TestCase):
+    @patch("b2b_crawler.discovery.fetch")
+    def test_resolves_relative_sitemap_directive(self, mock_fetch):
+        # Some robots.txt files declare a relative Sitemap: path, even
+        # though the spec calls for an absolute URL.
+        mock_fetch.return_value = _fake_response(
+            status_code=200, text="User-agent: *\nAllow: /\nSitemap: /sitemap.xml"
+        )
+        sitemaps = discovery.find_sitemap_urls("https://example.com")
+        self.assertEqual(sitemaps, ["https://example.com/sitemap.xml"])
+
+    @patch("b2b_crawler.discovery.fetch")
+    def test_keeps_absolute_sitemap_directive(self, mock_fetch):
+        mock_fetch.return_value = _fake_response(
+            status_code=200,
+            text="User-agent: *\nSitemap: https://cdn.example.com/sitemap.xml",
+        )
+        sitemaps = discovery.find_sitemap_urls("https://example.com")
+        self.assertEqual(sitemaps, ["https://cdn.example.com/sitemap.xml"])
+
+    @patch("b2b_crawler.discovery.fetch")
+    def test_falls_back_to_default_path(self, mock_fetch):
+        mock_fetch.return_value = _fake_response(status_code=404)
+        sitemaps = discovery.find_sitemap_urls("https://example.com")
+        self.assertEqual(sitemaps, ["https://example.com/sitemap.xml"])
+
+
 class ParseDateTests(unittest.TestCase):
     def test_parses_iso8601(self):
         dt = discovery.parse_date("2026-07-29T10:00:00Z")
