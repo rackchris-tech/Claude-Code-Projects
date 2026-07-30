@@ -1,0 +1,42 @@
+# Default crawl targets for the DemandView content-syndication crawler.
+#
+# This list is seeded from DemandView's current customer base. Resource-hub
+# paths are best-effort guesses and should be verified/adjusted per site —
+# the crawler also falls back to each site's XML sitemap, so an incorrect
+# resource_paths entry degrades gracefully rather than breaking the crawl.
+targets:
+  - company: Paychex
+    base_url: https://www.paychex.com
+    resource_paths: [/worx/, /worx/hr-payroll-topics]
+
+  - company: Paycor
+    base_url: https://www.paycor.com
+    resource_paths: [/resource-center/]
+
+  - company: SAP Concur
+    base_url: https://www.concur.com
+    resource_paths: [/resource-center]
+
+  - company: Pure Storage
+    base_url: https://www.purestorage.com
+    resource_paths: [/resources.html]
+
+  - company: Abnormal AI
+    base_url: https://abnormalai.com
+    resource_paths: [/resources/]
+
+  - company: Red Hat
+    base_url: https://www.redhat.com
+    resource_paths: [/en/resources]
+
+  - company: RingCentral
+    base_url: https://www.ringcentral.com
+    resource_paths: [/us/en/resources.html]
+
+  - company: G-P (Globalization Partners)
+    base_url: https://www.g-p.com
+    resource_paths: [/resources/]
+
+  - company: Qlik
+    base_url: https://www.qlik.com
+    resource_paths: [/us/resource-library]
