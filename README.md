@@ -23,6 +23,20 @@ For each target site the crawler:
 
 `robots.txt` disallow rules are always respected.
 
+## Known limitation: batch sitemap rebuilds
+
+Some sites bump `<lastmod>` on hundreds of pages at once during a site-wide
+rebuild (a redeploy, template change, CDN purge), unrelated to when any
+individual page's content actually changed. This shows up as a large batch of
+results sharing an identical or near-identical timestamp — often literal
+midnight UTC, or a burst of entries a few milliseconds apart — including
+pages that are clearly old (e.g. a report titled with a stale year). Treat a
+large single-company batch with round/clustered timestamps as noise, not a
+real signal; distinct, non-round timestamps across a small number of pages
+per site are the trustworthy result. Fixing this properly would mean
+diffing against a previous crawl's URL set (was this URL present last time?)
+rather than trusting `lastmod` alone — not yet implemented.
+
 ## Usage
 
 ```bash
