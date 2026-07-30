@@ -1,0 +1,116 @@
+# Crawl targets derived from HubSpot: the first 100 unique website domains
+# (by email address) belonging to contacts where target_contact = true,
+# taken in CRM order across two pages of 100 contacts each and deduplicated.
+#
+# No resource_paths are set here (100 sites is too many to hand-verify each
+# one's resource-hub URL) - the crawler falls back to sitemap discovery only
+# plus its generic /resources fallback.
+#
+# Known data-quality anomalies (email domain doesn't match the CRM company
+# name) - kept as-is per the literal "domain from email" instruction:
+#   - crimson.ua.edu labeled "Cisco" in HubSpot (University of Alabama email)
+#   - keyshot.com labeled "Shipday" in HubSpot
+#   - trendmicro.com labeled "TrendAI" in HubSpot
+#   - orderease.com labeled "GoCanvas" in HubSpot
+#   - tr.com has a job title ("Senior Campaign Planner - NA & EU") in the company field
+targets:
+  - {company: "ECI Software Solutions", base_url: "https://ecisolutions.com"}
+  - {company: "Slalom", base_url: "https://slalom.com"}
+  - {company: "Luma Health", base_url: "https://lumahealth.io"}
+  - {company: "Tray.ai", base_url: "https://tray.ai"}
+  - {company: "Advarra", base_url: "https://advarra.com"}
+  - {company: "Titan Cloud Software", base_url: "https://titancloud.com"}
+  - {company: "DroneDeploy", base_url: "https://dronedeploy.com"}
+  - {company: "Bretton AI", base_url: "https://bretton.com"}
+  - {company: "OroCommerce", base_url: "https://oroinc.com"}
+  - {company: "Field Effect", base_url: "https://fieldeffect.com"}
+  - {company: "The Marketing Practice", base_url: "https://tmpb2b.com"}
+  - {company: "Okta", base_url: "https://okta.com"}
+  - {company: "Omnicom Media Group", base_url: "https://omnicommediagroup.com"}
+  - {company: "Cloudera", base_url: "https://cloudera.com"}
+  - {company: "Panorama Education", base_url: "https://panoramaed.com"}
+  - {company: "Workleap", base_url: "https://workleap.com"}
+  - {company: "Exeros", base_url: "https://exeros-tech.co.uk"}
+  - {company: "SANS Institute", base_url: "https://sans.org"}
+  - {company: "Fusion Connect", base_url: "https://fusionconnect.com"}
+  - {company: "PRGX Global", base_url: "https://prgx.com"}
+  - {company: "Ping Identity", base_url: "https://pingidentity.com"}
+  - {company: "ImageTrend", base_url: "https://imagetrend.com"}
+  - {company: "TaxCloud", base_url: "https://taxcloud.com"}
+  - {company: "Avid", base_url: "https://avidai.com"}
+  - {company: "Paramify", base_url: "https://paramify.com"}
+  - {company: "Pave", base_url: "https://pave.com"}
+  - {company: "PDQ", base_url: "https://pdq.com"}
+  - {company: "Shipday (anomaly: email domain is keyshot.com)", base_url: "https://keyshot.com"}
+  - {company: "Empathy", base_url: "https://empathy.com"}
+  - {company: "Vensure Employer Solutions", base_url: "https://vensure.com"}
+  - {company: "Entrata", base_url: "https://entrata.com"}
+  - {company: "PTC", base_url: "https://ptc.com"}
+  - {company: "CoGo.Global", base_url: "https://cogo.global"}
+  - {company: "Harvey", base_url: "https://harvey.ai"}
+  - {company: "Amazon Web Services", base_url: "https://amazon.com"}
+  - {company: "Ironclad", base_url: "https://ironcladapp.com"}
+  - {company: "MANGO-OMC", base_url: "https://omc.com"}
+  - {company: "Palo Alto Networks", base_url: "https://paloaltonetworks.com"}
+  - {company: "Mixpanel", base_url: "https://mixpanel.com"}
+  - {company: "Rockwell Automation", base_url: "https://ra.rockwell.com"}
+  - {company: "FactSet", base_url: "https://factset.com"}
+  - {company: "Cisco (anomaly: email domain is crimson.ua.edu)", base_url: "https://crimson.ua.edu"}
+  - {company: "UserTesting", base_url: "https://usertesting.com"}
+  - {company: "NinjaOne", base_url: "https://ninjaone.com"}
+  - {company: "NVIDIA", base_url: "https://nvidia.com"}
+  - {company: "Salesforce", base_url: "https://salesforce.com"}
+  - {company: "Broadcom", base_url: "https://broadcom.com"}
+  - {company: "WEKA", base_url: "https://weka.io"}
+  - {company: "SAP", base_url: "https://sap.com"}
+  - {company: "Microsoft", base_url: "https://microsoft.com"}
+  - {company: "Adobe", base_url: "https://adobe.com"}
+  - {company: "tr.com (company field invalid: a job title, not a name)", base_url: "https://tr.com"}
+  - {company: "TrendAI (anomaly: email domain is trendmicro.com)", base_url: "https://trendmicro.com"}
+  - {company: "ServiceNow", base_url: "https://servicenow.com"}
+  - {company: "Trimble", base_url: "https://trimble.com"}
+  - {company: "Alida", base_url: "https://alida.com"}
+  - {company: "Qodo", base_url: "https://qodo.ai"}
+  - {company: "Procore Technologies", base_url: "https://procore.com"}
+  - {company: "ServicePower", base_url: "https://servicepower.com"}
+  - {company: "IGEL Technology", base_url: "https://igel.com"}
+  - {company: "CBIZ", base_url: "https://cbiz.com"}
+  - {company: "Zapier", base_url: "https://zapier.com"}
+  - {company: "Bettercomp", base_url: "https://bettercomp.com"}
+  - {company: "Fivetran", base_url: "https://fivetran.com"}
+  - {company: "Writer", base_url: "https://writer.com"}
+  - {company: "TriNet", base_url: "https://trinet.com"}
+  - {company: "Rippling", base_url: "https://rippling.com"}
+  - {company: "Justworks", base_url: "https://justworks.com"}
+  - {company: "Ivanti", base_url: "https://ivanti.com"}
+  - {company: "NovaOne", base_url: "https://novaonehealth.com"}
+  - {company: "Aegis AI Security", base_url: "https://aegisai.ai"}
+  - {company: "Autodesk", base_url: "https://autodesk.com"}
+  - {company: "Carrum Health", base_url: "https://carrumhealth.com"}
+  - {company: "Dynatron Software", base_url: "https://dynatronsoftware.com"}
+  - {company: "Color", base_url: "https://color.com"}
+  - {company: "GoFreight", base_url: "https://gofreight.com"}
+  - {company: "Redaptive", base_url: "https://redaptive.com"}
+  - {company: "The Virtual Hub", base_url: "https://thevirtualhub.com"}
+  - {company: "Astrix", base_url: "https://astrixinc.com"}
+  - {company: "Swimlane", base_url: "https://swimlane.com"}
+  - {company: "Acumen Information Systems", base_url: "https://acumenfl.com"}
+  - {company: "Benevity", base_url: "https://benevity.com"}
+  - {company: "Enhesa", base_url: "https://enhesa.com"}
+  - {company: "Sinch", base_url: "https://sinch.com"}
+  - {company: "Seekr", base_url: "https://seekr.com"}
+  - {company: "Actian", base_url: "https://actian.com"}
+  - {company: "Suralink", base_url: "https://suralink.com"}
+  - {company: "Telnyx", base_url: "https://telnyx.com"}
+  - {company: "Alloy", base_url: "https://alloy.com"}
+  - {company: "Kore.ai", base_url: "https://kore.com"}
+  - {company: "Continuous", base_url: "https://continuous.com"}
+  - {company: "CloudPay", base_url: "https://cloudpay.com"}
+  - {company: "Coupa Software", base_url: "https://coupa.com"}
+  - {company: "Spectro Cloud", base_url: "https://spectrocloud.com"}
+  - {company: "Criteria Corp", base_url: "https://criteriacorp.com"}
+  - {company: "Snyk", base_url: "https://snyk.io"}
+  - {company: "GoCanvas (anomaly: email domain is orderease.com)", base_url: "https://orderease.com"}
+  - {company: "Teramind", base_url: "https://teramind.co"}
+  - {company: "Mastra", base_url: "https://mastra.ai"}
+  - {company: "Blue Yonder", base_url: "https://blueyonder.com"}
